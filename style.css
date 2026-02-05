@@ -1,0 +1,67 @@
+
+body{margin:0;font-family:cursive}
+
+/* Loading */
+.loader{height:100vh;background:black;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.real-heart{font-size:120px;animation:pulse 1.2s infinite;filter:drop-shadow(0 0 25px #ff4d6d)}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.2)}100%{transform:scale(1)}}
+.loading-text{color:white;margin-top:20px}
+
+/* Login */
+.login{background:url('login-bg.jpg') center/cover;height:100vh;display:flex;justify-content:center;align-items:center}
+.login-box{background:rgba(0,0,0,.6);padding:25px;border-radius:12px}
+
+/* Home */
+.home{background:url('bg.jpg') center/cover;height:100vh}
+.desktop{padding:40px;display:flex;flex-direction:column;align-items:flex-start}
+.folder{margin-bottom:25px;text-align:center}
+.folder img{width:90px}
+.folder span{
+  display:block;
+  margin-top:5px;
+  color:white;
+  font-weight:bold;
+  text-shadow:
+   -1px -1px 0 #000,
+    1px -1px 0 #000,
+   -1px  1px 0 #000,
+    1px  1px 0 #000;
+}
+
+/* Letter */
+.letter-bg{background:#f5f1e8}
+.notebook{background:#fff;width:85%;height:80vh;margin:20px auto;padding:40px;
+background-image:linear-gradient(#ddd 1px,transparent 1px);
+  background-size:100% 35px;
+  letter-spacing:0.5px;
+font-size:22px;}
+
+/* Gallery */
+.gallery-bg{background:linear-gradient(#ffb6c1,#ff69b4);min-height:100vh;overflow:hidden}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:20px;position:relative;z-index:2}
+.grid img{width:100%;border-radius:10px}
+
+/* Floating hearts like falling leaves */
+.leaf-hearts::before{
+content:'💖 💕 💗 💓 💘 💞 💝';
+position:fixed;
+top:-15%;
+left:0;
+width:100%;
+font-size:28px;
+opacity:0.4;
+animation:float 8s linear infinite;
+white-space:nowrap;
+}
+
+@keyframes float{
+  0%{transform:translateX(0) translateY(0)}
+  100%{transform:translateX(-200px) translateY(120vh)}
+}
+
+/* Moments */
+.moments-bg{background:url('login-bg.jpg') center/cover;min-height:100vh}
+.card{width:260px;margin:20px auto;background:rgba(0,0,0,.6);border-radius:20px;padding:10px;color:white}
+.card img{width:100%;border-radius:15px}
+
+button{padding:10px 20px;margin:20px}

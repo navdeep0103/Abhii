@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Love Letter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="letter-bg">
+ <audio id="bgMusic" src="found.mp3"></audio>
+<div class="notebook"><p id="text"></p></div>
+<button onclick="history.back()">Back</button>
+<script>
+let msg = `To the world who means the worlds to me, 
+  
+Happiest Birthday My Special One 💗🫂🫶🏻✨️
+  
+On your special day I just want to tell you that no matter what happens between us I am and will always be with you. 
+You are the only one with whom I want to spend the rest of my life with ❤️
+  
+Once again Happy Birthday Sunshine 🫶🏻♥️✨️
+  
+I love you 💗🫂🫶🏻`;
+
+let i = 0;
+let musicStarted = false;
+let music = document.getElementById("bgMusic");
+
+// 🔥 USER INTERACTION REQUIRED (browser rule)
+document.body.addEventListener("click", startMusicOnce, { once:true });
+
+function startMusicOnce(){
+  music.volume = 0.5;
+  music.play();
+}
+
+function type(){
+  if(i < msg.length){
+    text.innerHTML += msg[i] === '\n' ? '<br>' : msg[i];
+    i++;
+    setTimeout(type, 70);
+  }
+}
+
+type();
+</script>
+</body>
+</html>
